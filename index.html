@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Portfolio - Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+        <!-- Vertical Slide Navigation Menu -->
+    <nav class="slide-nav" id="slideNav" role="navigation" aria-label="Main navigation">
+        <button class="nav-trigger" id="navTrigger" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="trigger-line"></span>
+            <span class="trigger-line"></span>
+            <span class="trigger-line"></span>
+        </button>
+        <div class="nav-overlay" id="navOverlay"></div>
+        <div class="nav-menu" id="navMenu">
+            <ul class="nav-items">
+                <li><a href="#hero" class="nav-item active">Home</a></li>
+                <li><a href="#intro" class="nav-item">About</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#services" class="nav-item">Services</a></li>
+                <li><a href="#experience" class="nav-item">Experience</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Hero Section with Diagonal Split -->
+    <section class="hero" id="hero">
+        <div class="hero-diagonal-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-label">Creative Developer</span>
+                <h1 class="hero-title">
+                    <span class="title-line">Crafting</span>
+                    <span class="title-line">Digital</span>
+                    <span class="title-line">Experiences</span>
+                </h1>
+                <p class="hero-description">Transforming ideas into innovative web solutions with passion and precision</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn-primary">Let's Collaborate</a>
+                    <a href="#experience" class="btn-ghost">View Work</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon">💻</div>
+                    <p>Frontend</p>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">🎨</div>
+                    <p>Design</p>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">⚡</div>
+                    <p>Performance</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+        <!-- Intro Section -->
+    <section class="intro" id="intro">
+        <div class="intro-container">
+            <div class="intro-content">
+                <span class="intro-label">About Me</span>
+                <h2 class="intro-title">Hello, I'm <span class="highlight">Hironmoy Rahman</span></h2>
+                <p class="intro-text">
+                    I'm a passionate full-stack developer with over 5 years of experience in creating 
+                    exceptional digital experiences. My expertise lies in translating complex problems 
+                    into elegant, user-friendly solutions.
+                </p>
+                <p class="intro-text">
+                    I specialize in modern web technologies and have a keen eye for design. When I'm 
+                    not coding, you'll find me exploring new technologies, contributing to open-source 
+                    projects, or mentoring aspiring developers.
+                </p>
+                <div class="intro-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">30+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn-primary">Hire Me</a>
+            </div>
+            <div class="intro-image">
+                <div class="image-frame">
+                    <img src="1752549332967.jpg" alt="Hironmoy Rahman">
+                </div>
+                <div class="floating-shape shape-1"></div>
+                <div class="floating-shape shape-2"></div>
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section - Hexagonal Grid -->
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">Technical Arsenal</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-hex" data-skill="html">
+                <div class="hex-inner">
+                    <span class="skill-icon">HTML5</span>
+                    <span class="skill-level">95%</span>
+                </div>
+            </div>
+            <div class="skill-hex" data-skill="css">
+                <div class="hex-inner">
+                    <span class="skill-icon">CSS3</span>
+                    <span class="skill-level">92%</span>
+                </div>
+            </div>
+            <div class="skill-hex" data-skill="js">
+                <div class="hex-inner">
+                    <span class="skill-icon">JavaScript</span>
+                    <span class="skill-level">88%</span>
+                </div>
+            </div>
+            <div class="skill-hex" data-skill="react">
+                <div class="hex-inner">
+                    <span class="skill-icon">React</span>
+                    <span class="skill-level">85%</span>
+                </div>
+            </div>
+            <div class="skill-hex" data-skill="node">
+                <div class="hex-inner">
+                    <span class="skill-icon">Node.js</span>
+                    <span class="skill-level">80%</span>
+                </div>
+            </div>
+            <div class="skill-hex" data-skill="ui">
+                <div class="hex-inner">
+                    <span class="skill-icon">UI/UX</span>
+                    <span class="skill-level">90%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - Zigzag Cards -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">What I Offer</h2>
+        </div>
+        <div class="services-container">
+            <div class="service-card left-align" data-aos="slide-right">
+                <div class="service-number">01</div>
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-desc">Building responsive, performant websites with modern technologies and best practices.</p>
+                <ul class="service-features">
+                    <li>Responsive Design</li>
+                    <li>Performance Optimization</li>
+                    <li>SEO Best Practices</li>
+                </ul>
+            </div>
+            <div class="service-card right-align" data-aos="slide-left">
+                <div class="service-number">02</div>
+                <h3 class="service-title">UI/UX Design</h3>
+                <p class="service-desc">Creating intuitive user interfaces with focus on user experience and visual appeal.</p>
+                <ul class="service-features">
+                    <li>Wireframing & Prototyping</li>
+                    <li>User Research</li>
+                    <li>Brand Identity</li>
+                </ul>
+            </div>
+            <div class="service-card left-align" data-aos="slide-right">
+                <div class="service-number">03</div>
+                <h3 class="service-title">Consulting</h3>
+                <p class="service-desc">Providing technical guidance and strategic insights for digital transformation.</p>
+                <ul class="service-features">
+                    <li>Tech Stack Selection</li>
+                    <li>Code Review</li>
+                    <li>Architecture Planning</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section - Timeline with Overlap -->
+    <section class="experience" id="experience">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">Journey So Far</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item" data-year="2024">
+                <div class="timeline-content">
+                    <h3>Senior Frontend Developer</h3>
+                    <span class="company">Tech Innovations Inc.</span>
+                    <p>Leading frontend architecture and mentoring junior developers on a team of 8.</p>
+                    <div class="tech-tags">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Next.js</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" data-year="2022">
+                <div class="timeline-content">
+                    <h3>Frontend Developer</h3>
+                    <span class="company">Digital Solutions Ltd.</span>
+                    <p>Developed and maintained multiple client projects with focus on performance.</p>
+                    <div class="tech-tags">
+                        <span>Vue.js</span>
+                        <span>SASS</span>
+                        <span>Webpack</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" data-year="2020">
+                <div class="timeline-content">
+                    <h3>Junior Web Developer</h3>
+                    <span class="company">Creative Agency</span>
+                    <p>Built responsive websites and learned modern development workflows.</p>
+                    <div class="tech-tags">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Geometric Form -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <span class="section-number">04</span>
+            <h2 class="section-title">Let's Connect</h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>Have a project in mind? Let's discuss how we can work together to bring your ideas to life.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <a href="mailto:hello@example.com">hironmoyrahaman@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <a href="tel:+1234567890">01871282756</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>Uttara, Dhaka</span>
+                    </div>
+                </div>
+                <div class="social-links">
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+        </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" required>
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required>
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" required></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Nexus Portfolio. Crafted with passion.</p>
+            <div class="footer-links">
+                <a href="#hero">Back to Top</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
